@@ -20,6 +20,7 @@ This project helps beginners understand:
 ```bash
 # Compile and run the program
 cargo run
+```
 
 🧰 Tech Stack
 Language: Rust
